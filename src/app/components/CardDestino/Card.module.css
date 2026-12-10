@@ -1,0 +1,33 @@
+.card {
+    padding: 2rem;
+    display: flex;
+    background-color: rgb(36, 153, 143);
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(52, 132, 146, 0.3);;
+    transition: transform 0.3s;
+}
+
+.card:hover{
+    transform: scale(1.02);
+}
+
+.card__poster{
+    width: 20%;
+    display: block;
+}
+
+.card__info{
+    padding: 2rem;
+}
+
+.card__title {
+    font-size: 1.1rem;
+    color: white;
+    margin: 0 0 0.5rem 0;
+}
+
+.card__description {
+    font-size: 1.5rem;
+    color: #f1eded;
+}
