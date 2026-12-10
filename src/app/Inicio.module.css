@@ -4,9 +4,8 @@
 }
 
 .conteudo{
-    padding: 5rem;
+    padding: 1rem;
     margin-bottom: 7rem;
-    
 }
 
 .conteudo__container{
@@ -16,4 +15,12 @@
 .imagem{
     height: 80%;
     width: 80%;
+}
+
+@media(max-width: 1500px){
+
+    .conteudo{
+        margin-bottom: 25rem;
+    }
+
 }

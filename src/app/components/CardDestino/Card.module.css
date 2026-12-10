@@ -1,7 +1,7 @@
 .card {
     padding: 2rem;
     display: flex;
-    background-color: rgb(36, 153, 143);
+    background-color: rgb(18, 114, 106);
     border-radius: 1rem;
     overflow: hidden;
     box-shadow: 0 4px 12px rgba(52, 132, 146, 0.3);;
@@ -22,12 +22,65 @@
 }
 
 .card__title {
-    font-size: 1.1rem;
+    font-size: 1.5rem;
     color: white;
     margin: 0 0 0.5rem 0;
 }
 
 .card__description {
     font-size: 1.5rem;
-    color: #f1eded;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+
+    .card {
+        padding: 1rem;
+        background-color: rgb(18, 114, 106);
+        border-radius: 1rem;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(52, 132, 146, 0.3);;
+        transition: transform 0.3s;
+    }
+
+    .card:hover{
+        transform: scale(1.02);
+    }
+
+    .card__poster{
+        width: 50%;
+        height: 80%;
+        display: flex;
+    }
+
+    .card__info{
+        padding: 0.2rem;
+    }
+
+    .card__title {
+        font-size: 0.8rem;
+        color: white;
+        margin: 0 0 0.5rem 0;
+    }
+
+    .card__description {
+        font-size: 0.5rem;
+        color: #ffffff;
+    }
+
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .card__info{
+        padding: 0.8rem;
+    }
+
+    .card__title {
+        font-size: 1.2rem;
+        color: white;
+        margin: 0 0 0.5rem 0;
+    }
+
+
 }

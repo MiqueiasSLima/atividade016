@@ -10,7 +10,7 @@ const Header = () => {
                     <Link href="/">Viajinx</Link>
                 </h1>
                 <nav className={styles.header__nav}>
-                    <Link href="/pages/inicio">Inicio</Link>
+                    <Link href="/">Inicio</Link>
                     <Link href="/pages/destinos">Destinos</Link>
                     <Link href="/pages/contato">Contato</Link>
                 </nav>

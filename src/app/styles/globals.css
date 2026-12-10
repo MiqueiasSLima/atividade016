@@ -2,7 +2,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #588335;
+  --foreground: #3d631e;
 }
 
 @theme inline {
@@ -14,7 +14,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #3e7237;
+    --background: #204e19;
     --foreground: #ededed;
   }
 }

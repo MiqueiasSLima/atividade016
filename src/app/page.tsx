@@ -1,7 +1,7 @@
 import Title from "@/app/components/Title/index"
 import styles from './Inicio.module.css'
 
-export default function Inicio() {
+export default function Home() {
   return (
      <>
      <div className={styles.conteudo}>
