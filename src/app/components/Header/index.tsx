@@ -11,8 +11,8 @@ const Header = () => {
                 </h1>
                 <nav className={styles.header__nav}>
                     <Link href="/">Inicio</Link>
-                    <Link href="/pages/destinos">Destinos</Link>
-                    <Link href="/pages/contato">Contato</Link>
+                    <Link href="/destinos">Destinos</Link>
+                    <Link href="/contato">Contato</Link>
                 </nav>
             </div>
         </header>
